@@ -1,0 +1,47 @@
+[
+  {
+    "id": "edf49ced-19e8-4983-b584-63e427aa6555",
+    "createdAt": "2026-07-23T13:28:52.971Z",
+    "name": "Floral Print Cotton Kurti",
+    "category": "Kurti Saree and Lehanga",
+    "price": 349,
+    "orig": 799,
+    "img": "https://images.unsplash.com/photo-1585744481400-9b5e6cedc30c?w=400&q=80",
+    "rating": 4.5,
+    "reviews": 1243,
+    "stock": "in-stock",
+    "supplier": "Meesho Supplier A",
+    "supplierSku": "MEE-KS-001",
+    "handlingDays": 2
+  },
+  {
+    "id": "04e22983-700d-4913-956f-7353e9c4adef",
+    "createdAt": "2026-07-23T13:28:52.981Z",
+    "name": "Wireless Bluetooth Earphones",
+    "category": "Electronics",
+    "price": 599,
+    "orig": 1999,
+    "img": "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=400&q=80",
+    "rating": 4.3,
+    "reviews": 5621,
+    "stock": "in-stock",
+    "supplier": "Electronics Bazaar",
+    "supplierSku": "EB-TWS-003",
+    "handlingDays": 1
+  },
+  {
+    "id": "46f6cd6c-7f85-47c7-a190-b104acd53519",
+    "createdAt": "2026-07-23T13:28:52.982Z",
+    "name": "Korean Face Cream SPF50",
+    "category": "Beauty and Health",
+    "price": 249,
+    "orig": 599,
+    "img": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&q=80",
+    "rating": 4.6,
+    "reviews": 3214,
+    "stock": "limited",
+    "supplier": "Beauty Korea Import",
+    "supplierSku": "BKI-FC-004",
+    "handlingDays": 2
+  }
+]
